@@ -1,0 +1,111 @@
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  width: 100vw;
+  height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  user-select: none;
+  -webkit-app-region: drag;
+  background-image: url("assest/outer-frame-bg.png");
+  background-size: cover;
+  background-repeat: no-repeat;
+  background-position: center;
+  overflow: hidden;
+}
+
+.app {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  gap: 0.75rem;
+  width: 13.375rem;
+  padding: 1rem 1.0625rem;
+  background-image: url("assest/outer-frame-bg.png");
+  background-size: cover;
+  background-repeat: no-repeat;
+  background-position: center;
+  opacity: 0.95;
+}
+
+button,
+input,
+textarea,
+select {
+  -webkit-app-region: no-drag;
+  cursor: pointer;
+}
+
+.title {
+  display: flex;
+  width: 100%;
+  max-width: 157px;
+  min-height: 27px;
+  padding: 0.25rem 0.625rem;
+  justify-content: center;
+  align-items: center;
+  border-radius: 6.25rem;
+  border: 1px solid #c079ff;
+  background: rgba(210, 164, 255, 0.4);
+  color: #fff;
+  font-family: "Pixelify Sans";
+  font-size: 1rem;
+  font-style: normal;
+  font-weight: 400;
+  line-height: normal;
+  text-align: center;
+}
+
+#calender {
+  display: flex;
+  width: 11.25rem;
+  min-height: 10.0625rem;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  gap: 0.45rem;
+  padding: 0.6rem 0.5rem;
+  background-image: url("assest/inner-frame-bg.png");
+  background-size: 100% 100%;
+  background-repeat: no-repeat;
+  background-position: center;
+}
+
+#day {
+  display: flex;
+  width: 100%;
+  min-height: 4.2rem;
+  justify-content: center;
+  align-items: center;
+  color: #fff;
+  text-align: center;
+  -webkit-text-stroke-width: 1.5px;
+  -webkit-text-stroke-color: #b58cd9;
+  font-family: Pixeboy, sans-serif;
+  font-size: 5.25rem;
+  font-style: normal;
+  font-weight: 400;
+  line-height: 1;
+  letter-spacing: 0.2rem;
+  margin: 0;
+}
+
+#month {
+  width: 100%;
+  color: #fff;
+  text-align: center;
+  -webkit-text-stroke-width: 1.5px;
+  -webkit-text-stroke-color: #b58cd9;
+  font-family: Pixeboy, sans-serif;
+  font-size: 1.6rem;
+  font-style: normal;
+  font-weight: 400;
+  line-height: 1;
+  letter-spacing: 0.18rem;
+  margin: 0;
+}
